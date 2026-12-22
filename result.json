@@ -1,0 +1,45 @@
+{
+  "k": 3,
+  "silhouette": 0.923,
+  "profiles": [
+    {
+      "members": [
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17"
+      ],
+      "days_since_last": 13.5,
+      "orders": 8.0,
+      "spend": 782.0
+    },
+    {
+      "members": [
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11"
+      ],
+      "days_since_last": 79.5,
+      "orders": 3.0,
+      "spend": 179.5
+    },
+    {
+      "members": [
+        "C00",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05"
+      ],
+      "days_since_last": 171.5,
+      "orders": 1.0,
+      "spend": 20.5
+    }
+  ]
+}
